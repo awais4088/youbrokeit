@@ -1,0 +1,13 @@
+{
+  "name": "youbrokeit",
+  "owner": {
+    "name": "YouBrokeIt"
+  },
+  "plugins": [
+    {
+      "name": "youbrokeit",
+      "source": "./",
+      "description": "Your AI says \"done\". YouBrokeIt checks what it broke, in a real browser, and sends it back to fix it."
+    }
+  ]
+}

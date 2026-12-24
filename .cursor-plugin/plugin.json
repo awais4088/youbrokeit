@@ -1,0 +1,8 @@
+{
+  "name": "youbrokeit",
+  "version": "0.1.0",
+  "description": "Your AI says \"done\". YouBrokeIt checks what it broke, in a real browser, and sends it back to fix it.",
+  "skills": "./skills/",
+  "hooks": "./hooks/cursor.json",
+  "license": "MIT"
+}

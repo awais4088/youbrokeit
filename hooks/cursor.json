@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/dist/youbrokeit.js\" hook prompt cursor",
+        "timeout": 15
+      }
+    ],
+    "stop": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/dist/youbrokeit.js\" hook stop cursor",
+        "timeout": 180
+      }
+    ],
+    "beforeShellExecution": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/dist/youbrokeit.js\" hook pretool cursor",
+        "timeout": 15,
+        "matcher": "(approve|remove)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "type": "command",
+        "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/youbrokeit.js\" hook prompt copilot",
+        "timeoutSec": 15
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/youbrokeit.js\" hook stop copilot",
+        "timeoutSec": 180
+      }
+    ],
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "node \"${CLAUDE_PLUGIN_ROOT}/dist/youbrokeit.js\" hook pretool copilot",
+        "timeoutSec": 15
+      }
+    ]
+  }
+}

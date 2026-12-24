@@ -1,0 +1,22 @@
+{
+  "name": "youbrokeit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Your AI says \"done\". YouBrokeIt checks what it broke, in a real browser, and sends it back to fix it.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2"
+  },
+  "license": "MIT"
+}
