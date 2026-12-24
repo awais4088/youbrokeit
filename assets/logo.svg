@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="YouBrokeIt: a check mark that has snapped">
+  <defs>
+    <path id="check" d="M27 66 50 90 95 37" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <clipPath id="kept"><path d="M-13-12 60 50 72 53 73 66 85 71 141 119V200H-20Z"/></clipPath>
+    <clipPath id="snapped"><path d="M-13-12 60 50 72 53 73 66 85 71 141 119V-40H-13Z"/></clipPath>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#E8472B"/>
+  <use href="#check" clip-path="url(#kept)"/>
+  <g transform="translate(9 -5) rotate(16 84 50)"><use href="#check" clip-path="url(#snapped)"/></g>
+</svg>
